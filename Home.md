@@ -32,3 +32,4 @@ Run the Simulation
 
 Bonding Curve Library
 
+[Join the community](https://t.me/+nOzYXaXAFE41YzBk)
